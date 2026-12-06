@@ -20,7 +20,7 @@ Scan all six faces, review the detected colors, and follow the solution in an in
 
 Our team, **Gartic2.0**, built a Python bot for El Guardián. It uses gradient boosting to detect claims in AI-generated answers that are unsupported by the supplied sources.
 
-[Browse submission 16 in my fork](https://github.com/joseC2209/malackathon_gartic/tree/d96f050a58c5c38ae08d5093072659e9ee6fa3cf/entregas/gartic2.0/entrega_16) · [Original submission PR](https://github.com/jotajota1302/material/pull/39)
+[Project overview and run instructions](https://github.com/joseC2209/malackathon_gartic#readme) · [Submission 16](https://github.com/joseC2209/malackathon_gartic/tree/d96f050a58c5c38ae08d5093072659e9ee6fa3cf/entregas/gartic2.0/entrega_16) · [Original submission PR](https://github.com/jotajota1302/material/pull/39)
 
 ### BancoSol Campaign Management
 
