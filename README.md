@@ -1,82 +1,41 @@
-<h1 align="center">Hi, I'm José Carlos Durán Nuño 👋</h1>
-<p align="center"><strong>Final-year Software Engineering student · University of Málaga</strong></p>
-<p align="center">
-  <img alt="Artificial Intelligence" src="https://img.shields.io/badge/Artificial%20Intelligence-10233F?style=for-the-badge">
-  <img alt="Computer Vision" src="https://img.shields.io/badge/Computer%20Vision-67E8F9?style=for-the-badge">
-  <img alt="Mobile App Development" src="https://img.shields.io/badge/Mobile%20App%20Development-10233F?style=for-the-badge">
-</p>
-<p align="center"><a href="https://github.com/joseC2209?tab=repositories">Browse my repositories</a></p>
+# José Carlos Durán Nuño
 
-## 👋 About me
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-10233F?style=flat-square) ![Mobile Development](https://img.shields.io/badge/Mobile%20Development-10233F?style=flat-square) ![Applied AI](https://img.shields.io/badge/Applied%20AI-67E8F9?style=flat-square)
 
-I'm in my final year of Software Engineering at the University of Málaga (UMA). Through university projects and hackathons, I've worked on web interfaces, APIs, databases and computer vision. I'm particularly interested in building mobile apps that use a camera to help people solve practical problems.
+I’m a final-year Software Engineering student at the **University of Málaga**. For my bachelor’s thesis, I’m building a mobile app that takes a 2×2 Rubik’s Cube from a camera scan to a step-by-step 3D solution.
 
-## 🔍 Currently
+[Explore my thesis](https://github.com/joseC2209/escanner-rubik#readme) · [Browse my repositories](https://github.com/joseC2209?tab=repositories)
 
-I'm developing my bachelor's thesis, a camera-based Rubik's Cube scanner and solver. The project brings together image processing in OpenCV, a solver written in C++, and a Godot interface that walks users through the solution in 3D.
+## Selected work
 
-## 🛠️ Skills
+### [Rubik’s Cube Scanner & Solver](https://github.com/joseC2209/escanner-rubik#readme)
 
-### Languages
+Scan all six faces, review the detected colors, and follow the solution in an interactive 3D viewer. I use OpenCV for color detection and integrate the C++ solver into Godot through GDExtension. The project has been tested on Android and Windows.
 
-![Java](https://img.shields.io/badge/Java-10233F?style=for-the-badge&logo=openjdk&logoColor=67E8F9)
-![Python](https://img.shields.io/badge/Python-10233F?style=for-the-badge&logo=python&logoColor=67E8F9)
-![C](https://img.shields.io/badge/C-10233F?style=for-the-badge&logo=c&logoColor=67E8F9)
-![C++](https://img.shields.io/badge/C%2B%2B-10233F?style=for-the-badge&logo=cplusplus&logoColor=67E8F9)
-![JavaScript](https://img.shields.io/badge/JavaScript-10233F?style=for-the-badge&logo=javascript&logoColor=67E8F9)
-![SQL](https://img.shields.io/badge/SQL-10233F?style=for-the-badge)
+`C++` · `OpenCV` · `Godot` · `CMake`
 
-### Computer vision, app and web development
+### Evidence-based AI Answer Verification
 
-![OpenCV](https://img.shields.io/badge/OpenCV-10233F?style=for-the-badge&logo=opencv&logoColor=67E8F9)
-![Godot](https://img.shields.io/badge/Godot-10233F?style=for-the-badge&logo=godotengine&logoColor=67E8F9)
-![React](https://img.shields.io/badge/React-10233F?style=for-the-badge&logo=react&logoColor=67E8F9)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-10233F?style=for-the-badge&logo=springboot&logoColor=67E8F9)
-![FastAPI](https://img.shields.io/badge/FastAPI-10233F?style=for-the-badge&logo=fastapi&logoColor=67E8F9)
-![Node.js](https://img.shields.io/badge/Node.js-10233F?style=for-the-badge&logo=nodedotjs&logoColor=67E8F9)
+**1st place · NTT DATA Challenge, Malackathon 2026**
 
-### Databases and developer tools
+Our team built a tool for checking AI-generated answers against source documents. It shows which claims are supported by the evidence, which are contradicted, and which cannot be verified from the documents provided.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-10233F?style=for-the-badge&logo=postgresql&logoColor=67E8F9)
-![MySQL](https://img.shields.io/badge/MySQL-10233F?style=for-the-badge&logo=mysql&logoColor=67E8F9)
-![MongoDB](https://img.shields.io/badge/MongoDB-10233F?style=for-the-badge&logo=mongodb&logoColor=67E8F9)
-![Git](https://img.shields.io/badge/Git-10233F?style=for-the-badge&logo=git&logoColor=67E8F9)
-![Docker](https://img.shields.io/badge/Docker-10233F?style=for-the-badge&logo=docker&logoColor=67E8F9)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-10233F?style=for-the-badge&logo=githubactions&logoColor=67E8F9)
+`React` · `TypeScript` · `Vite` · `React Aria`
 
-## 💡 Featured projects
+### BancoSol Campaign Management
 
-### 🥇 AI Answer Verification · Malackathon 2026
+Our team built a web application to help BancoSol coordinate food collection campaigns across stores and volunteer shifts. I worked on database design and contributed to both frontend and backend development.
 
-**First place in the NTT DATA challenge.** Our team built a tool for checking AI-generated answers against documents supplied by the user. The interface lets users see which claims the sources support, which they contradict, and which cannot be verified from the available material.
+### [MyTriboo](https://github.com/migueel26/MyTriboo#readme)
 
-**Frontend stack** · React, TypeScript, Vite, React Aria, i18next and Motion
+A collaborative social networking project built around shared interests. The repository includes Java models for posts, events, connections, and messaging, along with a link to the web prototype.
 
-### 🧩 Rubik's Cube Scanner & Solver · Bachelor's thesis
+`Java` · `HTML` · `CSS` · `JavaScript`
 
-The app captures all six faces of a 2×2 cube with a camera and lets users review the detected colors before solving it. It then displays the moves in a 3D viewer. The project repository documents testing on Windows and Android.
+## Tools I work with
 
-**Stack** · C++, OpenCV, Godot and CMake
+- **Vision and app development** · C++, Python, OpenCV, Godot
+- **Web and APIs** · Java, JavaScript, React, Spring Boot, FastAPI, Node.js
+- **Data and delivery** · SQL, PostgreSQL, MySQL, MongoDB, Git, Docker, GitHub Actions
 
-[View the repository and build instructions](https://github.com/joseC2209/escanner-rubik#readme)
-
-### 🤝 BancoSol · Campaign Management Platform
-
-Our team developed a web application to help BancoSol coordinate food collection campaigns. The platform manages campaigns, stores, volunteer shifts and user permissions. I contributed to database design and to development across the backend and frontend.
-
-### 🌐 MyTriboo · Social Networking Platform
-
-Our team designed a platform where users can connect around shared interests, publish posts and events, and communicate through private or group chats. The repository contains Java models and a link to the web interface prototype.
-
-**Stack** · Java, HTML, CSS and JavaScript
-
-[View the team repository](https://github.com/migueel26/MyTriboo#readme)
-
-## 🌍 Languages
-
-- **Spanish** · Native
-- **English** · Cambridge B2 certification
-
-## 🚀 Goals
-
-I want to work on mobile and web applications that bring computer vision or AI into everyday workflows. I'm especially interested in taking a feature from prototype to a usable application, including testing how it behaves on real devices.
+**Languages** · Spanish (native) · English (Cambridge B2)
