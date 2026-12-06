@@ -18,13 +18,15 @@ Scan all six faces, review the detected colors, and follow the solution in an in
 
 **1st place · NTT DATA Challenge, Malackathon 2026**
 
-Our team built a tool for checking AI-generated answers against source documents. It shows which claims are supported by the evidence, which are contradicted, and which cannot be verified from the documents provided.
+Our team, **Gartic2.0**, built a Python bot for El Guardián. It uses gradient boosting to detect claims in AI-generated answers that are unsupported by the supplied sources.
 
-`React` · `TypeScript` · `Vite` · `React Aria`
+[Browse submission 16 in my fork](https://github.com/joseC2209/malackathon_gartic/tree/d96f050a58c5c38ae08d5093072659e9ee6fa3cf/entregas/gartic2.0/entrega_16) · [Original submission PR](https://github.com/jotajota1302/material/pull/39)
 
 ### BancoSol Campaign Management
 
-Our team built a web application to help BancoSol coordinate food collection campaigns across stores and volunteer shifts. I worked on database design and contributed to both frontend and backend development.
+Our team built a web application to help BancoSol coordinate food collection campaigns across stores and volunteer shifts. I contributed to database design and worked across the frontend and backend on the view that lists stores in a campaign zone.
+
+[Team frontend](https://github.com/germantes/tecnologia-del-cliente-web-proyecto#readme) · [Team backend](https://github.com/germantes/springboot-backend#readme)
 
 ### [MyTriboo](https://github.com/migueel26/MyTriboo#readme)
 
