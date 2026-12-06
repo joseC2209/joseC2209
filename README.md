@@ -30,7 +30,9 @@ Our team built a web application to help BancoSol coordinate food collection cam
 
 ### [MyTriboo](https://github.com/migueel26/MyTriboo#readme)
 
-A collaborative social networking project built around shared interests. The repository includes Java models for posts, events, connections, and messaging, along with a link to the web prototype.
+A collaborative social networking project built around shared interests. The repository includes Java models for posts, events, connections, and messaging, and the web prototype illustrates how those features would look in the browser.
+
+[Open the web prototype](https://juliaa64.github.io/MyTriboo/index.html)
 
 `Java` · `HTML` · `CSS` · `JavaScript`
 
